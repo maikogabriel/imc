@@ -1,0 +1,67 @@
+/* Estilo geral da página */
+body {
+    font-family: Arial, sans-serif;
+    /* Fundo com imagem + gradiente */
+    background: 
+        linear-gradient(135deg, rgba(137, 247, 254, 0.9), rgba(102, 166, 255, 0.9)),
+        url("46ef02bf-8675-4e3c-8043-49370f924122.png");
+        background-size: cover;         /* Faz a imagem cobrir toda a tela */
+        background-repeat: no-repeat;   /* Evita repetição */
+        background-position: center;    /* Centraliza a imagem */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+}
+
+/* Container central */
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 300px;
+}
+
+/* Título */
+h1 {
+    color: #333;
+}
+
+/* Inputs e botão */
+label, input, button {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+/* Campos de entrada */
+input {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Botão */
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Efeito hover no botão */
+button:hover {
+    background-color: #45a049;
+}
+
+/* Texto do resultado */
+#resultado, #classificacao {
+    font-weight: bold;
+    margin-top: 15px;
+}
